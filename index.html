@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hover Letters</title>
+    <link rel="stylesheet" href="">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 90vh;
+            background-color: rgb(30, 62, 71);
+        }
+
+        .heading {
+            font-size: 100px;
+            font-family: Arial, sans-serif;
+            color: rgb(149, 219, 221);
+        }
+
+        .heading span {
+            display: inline-block;
+            transition: 0.3s ease;
+        }
+
+        /* Hover effect */
+        .heading span:hover {
+            font-size: 130px;
+            color: rgb(243, 245, 245);
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+                /* animation: spinAnimation 1s; */
+        }
+
+        /* Animation */
+        /* @keyframes spinAnimation {
+            0% {
+                transform: rotate(0deg);
+                background-color: red;
+            }
+
+            50% {
+                transform: rotate(180deg);
+                background-color: blue;
+                border-radius: 10%;
+                border: 20px dotted #923333;
+            }
+
+            100% {
+                transform: rotate(360deg);
+                background-color: rgb(93, 13, 104);
+            }
+        } */
+    </style>
+</head>
+
+<body>
+    <h1 class="heading">
+        <span>H</span>
+        <span>O</span>
+        <span>V</span>
+        <span>E</span>
+        <span>R</span>
+        <span> </span>
+        <span>M</span>
+        <span>E</span>
+    </h1>
+</body>
+
+</html>
