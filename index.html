@@ -26,33 +26,32 @@
             transition: 0.3s ease;
         }
 
-        /* Hover effect */
         .heading span:hover {
-            font-size: 130px;
+            transform: scale(130%);
             color: rgb(243, 245, 245);
-            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
-                /* animation: spinAnimation 1s; */
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            animation: spinAnimation 2s;
         }
 
         /* Animation */
-        /* @keyframes spinAnimation {
+        @keyframes spinAnimation {
             0% {
                 transform: rotate(0deg);
                 background-color: red;
             }
 
             50% {
-                transform: rotate(180deg);
+                transform: rotate(20deg);
                 background-color: blue;
                 border-radius: 10%;
                 border: 20px dotted #923333;
             }
 
             100% {
-                transform: rotate(360deg);
+                transform: rotate(180deg);
                 background-color: rgb(93, 13, 104);
             }
-        } */
+        }
     </style>
 </head>
 
